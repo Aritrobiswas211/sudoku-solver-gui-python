@@ -21,7 +21,7 @@ A Python-based GUI application that allows users to enter Sudoku puzzles and sol
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sudoku-solver-gui-python.git
+git clone https://github.com/Aritrobiswas211/sudoku-solver-gui-python.git
 ```
 
 2. Navigate to the project directory:
